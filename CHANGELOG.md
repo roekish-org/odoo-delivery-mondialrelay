@@ -3,6 +3,16 @@
 Format inspiré de [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/).
 Ce projet suit le versionnage des modules Odoo (`19.0.x.y.z`).
 
+## [19.0.1.2.2] - 2026-12-01
+
+### Corrigé
+
+- **Fiche Odoo Apps** : l'encadré d'installation, les pastilles et le logo
+  retrouvent leur fond, que la boutique supprimait. Les boutons vers la
+  documentation et GitHub, que la boutique rendait inactifs, laissent place à
+  un tableau « Documentation and support » avec les adresses en clair, un lien
+  e-mail et des liens vers nos autres modules.
+
 ## [19.0.1.2.0] - 2026-10-03
 
 ### Ajouté
